@@ -1,0 +1,90 @@
+# ================= FRONTEND (Vite / React) =================
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor / OS
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.sw?
+*.tmp
+*.bak
+*~
+
+# ================= BACKEND (Flask / Python) =================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Flask-specific
+instance/
+.webassets-cache
+
+# Databases
+*.db
+*.sqlite*
+*.sql
+
+# Environment variables
+.env*
+!.env.example
+
+# Build / distribution artifacts
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib*/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ================= PROJECT SPECIFIC =================
+uploads/
+images/
+!uploads/.gitkeep
+!images/.gitkeep
+
+# Misc
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Garbage or accident files
+-files
+committed
+tatus --ignored
